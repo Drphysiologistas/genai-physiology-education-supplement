@@ -1,0 +1,12 @@
+"Derived numerators assume 25 AI and 25 faculty items in Mufti 2025, as stated in its Methods; Chauhan distractor denominators were not reported and are not imputed.",,,,,,,
+,,,,,,,
+Study,Panel metric,AI-generated (%),Faculty-written (%),AI numerator/denominator,Faculty numerator/denominator,Definition,Source location
+Dhanvijay 2025,Items rated easy,46,8,23/50,4/50,Difficulty index > 70,Table 3 (P < 0.0001 for the difficulty distribution)
+Chauhan 2025,Items rated easy,45,27.5,18/40,11/40,Difficulty index > 70%,Results (easy 18 vs 11)
+Mufti 2025,Items rated easy,48,40,12/25 (derived from % and 25 items),10/25 (derived),Difficulty-index category 'easy',Results; Table (percentages author-reported)
+Dhanvijay 2025,Poor discrimination,48,32,24/50,16/50,Discrimination index <= 0.20,"Table 3 (difference not significant, P = 0.41)"
+Chauhan 2025,Poor discrimination,22.5,2.5,9/40,1/40,Discrimination index < 0.15,Results (discrimination categories)
+Mufti 2025,Poor discrimination,36,20,9/25 (derived),5/25 (derived),Poor discrimination category,Results; Table (percentages author-reported)
+Dhanvijay 2025,Distractor problems,58,42,29/50,21/50,% of items with at least one non-functional distractor,Table 3 (P = 0.001 for the NFD distribution)
+Chauhan 2025,Distractor problems,33.75,13.75,Not reported,Not reported,% of distractors non-functional (selected by <5%),Results (percentages author-reported; denominators not reported)
+Mufti 2025,Distractor problems,68,36,17/25 (derived),9/25 (derived),% of items with low distractor efficiency,Results; Table (percentages author-reported)

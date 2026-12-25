@@ -1,0 +1,23 @@
+Supplemental Table S8. Benchmarking studies: accuracy of generative AI on physiology questions (n = 20; Core then Peripheral by year),,,,,
+,,,,,
+Study,Question set; language,Models (date),Key findings,Main limitation / reporting note,DOI
+Agarwal 2023,55 conceptual MCQs; English,"ChatGPT-3.5, Claude-2 (Aug 2023)",73% vs 47% correct (P = 0.006); better Claude explanations,No item analysis or Bloom classification,10.7759/cureus.46222
+Banerjee 2023,Expert-written reasoning questions; English,ChatGPT-3.5 (May-Jun 2023),Mean 3.72/5 (reported 77%); lowest for mass balance and endocrine,82 questions written but 60 analysed,10.7759/cureus.43314
+Crowther 2023,100 realistic + 100 hypothetical MCQs; English,"GPT-3.5/4, YouChat, Bard (Jan-Mar 2023)",Hypothetical items -15.5 points (69.7% vs 54.2%); GPT-4 86.4% vs 79.0% (NS),Chatbots as models of students,10.1128/jmbe.00153-23
+Dhanvijay 2023,77 case vignettes; English,"ChatGPT-3.5, Bard, Bing (Jul 2023)",SOLO scores 3.19 vs 2.91 vs 2.15 (p < 0.0001),Some systems had only 2 cases,10.7759/cureus.42972
+Subramani 2023,"University exam: essays, short notes, 20 MCQs; English",ChatGPT (Feb 2023),17/20 MCQs correct; 'distinction' (>75%); no diagrams,Research letter; total score not reported,10.1152/advan.00036.2023
+Bayer 2024,20 veterinary physiology MCQs; language not stated,"ChatGPT-4, 4o, Gemini","90% (4o), 75% (Gemini), 60% (GPT-4) vs students 70%",Abstract states that all tools outperformed students,10.46328/ijtes.585
+Luke 2024,44 tutorial/CBL essay questions; English,GPT-3.5; GPT-4 subset,Mean 74.7/100; recall 91.4 vs analysis 59.8 (p = .009); weak clinical application,Examiners not blinded to AI,10.1080/0142159X.2024.2308779
+Rocha-Silva 2024,Generic and persona prompts; English,"ChatGPT-3.5, 4o (2024)",Both repeated the lactic-acid misconception; crafted prompts improved answers,No rubric or independent raters,10.1152/advan.00073.2024
+Shojaee-Mend 2024,20 neurophysiology questions; English and Persian,"ChatGPT-3.5, Claude 2, Bard (Nov-Dec 2023)",Mean 3.87/5; English 4.18 vs Persian 3.56 (NS); integrative topics weakest; one Persian failure traced to translation of a term,20 items; single attempt,10.1038/s41598-024-60405-y
+Soulage 2024,"Data-analysis exam, 6 open questions; translated to English",ChatGPT-3.5 (May-Nov 2023),Median 75% vs students 59% (P < 0.0001); 0% vs 29% failed; 2.2% answers wrong,Abstract 56% vs Results 59%; single grader,10.1152/advan.00181.2023
+Agarwal 2025,40 item-analysed MCQs; English,"6 free LLMs (Mar 2025), 3 users each",Accuracy 79-95%; reliability 70-95%; unrelated to item difficulty; all failed an MCV calculation,Abstract conflates accuracy and reliability,10.7759/cureus.81871
+Banerjee 2025,30 textbook MCQs; English,GPT-3.5 vs GPT-4 (Jul 2024),83.3% vs 60.0% (p = 0.045); explanations 76.7% vs 53.3%,Textbook items may be in training data,10.7759/cureus.83552
+Kchaou 2026,"101 official MCQs, 505 propositions; French","ChatGPT-5.1, Qwen-3 Max, Perplexity (Nov 2025)","Exact concordance 79.2%, 74.3%, 62.4% (Q = 10.18, p = 0.006); proposition accuracy 90-94%",Bonferroni threshold inconsistently applied,10.62438/tunismed.v104i05.6620
+Prabhu 2026a,120 MCQs + 48 SAQs from block exams; English,GPT-4-turbo,"MCQs 78% vs student means 50-70%; weak on CNS/special-senses SAQs (e.g., osmolarity vs volume)",Abstract-Results block mismatch; ethics not reported,10.31436/imjm.v25i01.3212
+Prabhu 2026b,50 USMLE-bank vignette MCQs; English,"ChatGPT, Copilot (Jan 2025)",96% vs 94%; both missed a hypothyroidism and an arrhythmia item,Commercial bank items; model version ambiguous,10.31436/imjm.v25i01.3213
+Huang 2024,600 licensure MCQs (79 physiology); Chinese/English,Custom GPT-4,"Overall 87.8%; physiology 83.5% (below biochemistry, histology, pharmacology)",Text and tables disagree (525 vs 527),10.1177/20552076241233144
+Meo 2025,100 MCQs (10 physiology); English,"DeepSeek-R1, GPT-4, Gemini 1.5 Pro (Jan-Feb 2025)","Physiology 80%, 90%, 70% (NS); overall 82-84%",10 items per subject; identical p-values,10.12669/pjms.41.7.12183
+Mine 2025,"Dental licensure (~15 oral physiology); Japanese, images","GPT-4o, o1, Claude 3.5, Gemini 2.0",Oral physiology 86.7-100%; text >> image items,Small physiology subset,10.1016/j.jds.2025.03.018
+Wu 2025,"1,188 licensure MCQs (162 physiology); Chinese, English","GPT-3.5, GPT-4, GPT-4o","Physiology 55.6%, 92.0%, 92.6%: significantly weakest subject for all models; Chinese vs English NS",Language-comparison figure differs from main result,10.1371/journal.pone.0324841
+Martin 2026,85 physiology textbook items + 25 COMLEX items; English,ChatGPT-3.5,"Physiology textbook items 77.7% (Ganong 82.4%, Case Files 58.8%); COMLEX 56%",Item count inconsistent (113 vs about 110),10.1016/j.ijosm.2026.100816

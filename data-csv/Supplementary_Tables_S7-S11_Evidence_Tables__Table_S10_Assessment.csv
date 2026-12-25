@@ -1,0 +1,13 @@
+Supplemental Table S10. Assessment and feedback studies (n = 10),,,,,
+,,,,,
+Study,Task,Models,Key findings,Main limitation / reporting note,DOI
+Agarwal 2023b,Generate reasoning MCQs,"ChatGPT, Bard, Bing (Jun 2023)",Valid but easy items; little reasoning required (median 1/3); Turnitin similarity 39-52%,No student item analysis,10.7759/cureus.40977
+Teckwani 2024,Grade written assignments,"GPT-3.5, GPT-4o, Gemini",Human-LLM agreement 36-44%; GPT models inconsistent between rounds; Gemini 71%,Same prompt for all models,10.1152/advan.00137.2024
+Camarata 2025,Generate practice MCQs,GPT-4 (2023),22% factual errors; 60% weak distractors; 91% usable as templates; 3 withdrawn after student reports,Count inconsistencies,10.1152/advan.00106.2024
+Chauhan 2025,Generate scenario MCQs used in tests,ChatGPT-4 (Mar 2023),Ideal items 22.5% vs faculty 47.5%; non-functional distractors 33.8% vs 13.8%; reviewers could not identify source,Unclear whether AI items were refined before use,10.1007/s40593-025-00471-z
+Dhanvijay 2025,Generate MCQs used in a real exam,DeepSeek R1,AI items easier (difficulty index 0.64 vs 0.47); similar discrimination; more non-functional distractors,Items pre-screened by experts,10.1152/advan.00197.2025
+Hyatt 2025,Detect AI-written essays,4 detectors; 9 human raters,"Best detectors TPR 93.9%, FPR 1.3%; humans FPR 5.0%; aggregate detectors cleared false positives",Unedited AI text only,10.1152/advan.00235.2024
+Mufti 2025,Generate MCQs used in a test,"Gemini, Llama, Copilot, ChatGPT",Desired difficulty 16% vs teachers 52%; low distractor efficiency 68% vs 36%; poor discrimination 36% vs 20%,Several internal inconsistencies,10.1055/s-0045-1813040
+Montrezor 2026,"AI-based formative assessment (prompt, critique, revise)",ChatGPT (free),Prompt construction hardest; students found physiological errors; group format preferred,Analysis method not described,10.1152/advan.00318.2025
+Bolgova 2025,Grade a physiology SAQ,"5 LLMs, own vs expert rubric",Best kappa 0.53 (DeepSeek); rubric lowered agreement for some models,Peripheral; one physiology question,10.1080/10872981.2025.2550751
+Sawamura 2025,Generate licensure MCQs,Custom GPT (Jan 2025),Physiology items 100% correct answers; ratings 8.4-9.3/10; low similarity to past items,Peripheral; reviewer count inconsistent,10.7759/cureus.79183

@@ -1,0 +1,9 @@
+Study,Classification,Outcome label,Time point,Result plotted,Reported or calculated,Risk of bias,Detail
+Ribeiro 2026,Comparison with and without AI,Learning (test without AI),End of semester,Gain difference 1.41 points (95% CI 0.54-2.27),Author-reported,High (RoB 2),Table S12
+Cimen 2026,Comparison with and without AI,Learning (test without AI),Immediate,d = 0.99 vs time-matched notes; d = 1.17 vs traditional (no CIs),Author-reported,Some concerns (RoB 2),Table S12
+Cao 2026,Comparison with and without AI,Course scores; AI access during assessment unclear,End of course,Mean difference 5.6 points of 100 (95% CI 4.3-6.9),Reviewer-calculated (Welch; Table S15),Serious (ROBINS-I),"Tables S12, S15"
+Revathy 2026,Comparison with and without AI,Learning (MCQ gains without AI) and retention,Immediate; 1 and 2 months,Gain in 2 of 6 cases; 1 month P = 0.032; 2 months P = 0.068,Author-reported,Serious (ROBINS-I),Table S12
+Sundareswaran 2026,Comparison with and without AI,Learning (test without AI),Immediate,Mean difference -0.4 points of 15 (95% CI -1.6 to 0.8),Reviewer-calculated (Welch; conditional on 45 analysed per group; Table S15); author-reported P = 0.81,Moderate (ROBINS-I; provisional),"Tables S12, S15"
+Elsamanoudy 2026,Comparison with and without AI,Module grades; AI access during assessment unclear,End of module,76.3 vs 74.3 and 74.4; P = 0.741,Author-reported,Critical (ROBINS-I),Table S12
+Nagao 2026,Comparison with and without AI,AI-assisted task performance,Immediate,7.23 vs 7.47; P = 0.54,Author-reported,Serious (ROBINS-I),Table S12
+Kirpalani 2026,Reliance on AI advice,Answer change with AI explanation available,Immediate,Net +3.8 percentage points; 8.3% changed correct to incorrect,Author-reported,Not assessed (no intervention comparison),Table S12

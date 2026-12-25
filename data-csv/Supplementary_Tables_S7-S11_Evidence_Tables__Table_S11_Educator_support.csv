@@ -1,0 +1,9 @@
+Supplemental Table S11. Educator and curriculum support studies (n = 6),,,,,
+,,,,,
+Study,Educator use,Evidence type,Key findings,Main limitation / reporting note,DOI
+Bell 2025,Scaffold GenAI across a lab course (guide + guided prompting),Practice report,"AI helped with vocabulary, questions, R code; failed to give valid references",No evaluation data,10.1152/advan.00130.2024
+Crowther 2025,Create and upgrade learning objectives; write aligned MCQs,Instructor ratings of outputs,Only 38.3% of outputs met all criteria; higher-order requests less successful,Unvalidated ratings; mixed courses,10.1152/advan.00159.2024
+Davis 2025,"Revise textbook, slides, question banks and worksheets for a flipped course",Design case,Miskeyed items 2-3% -> <0.5%; exams about 2% higher; AI introduced factual and keying errors,Uncontrolled before-after; confounded,10.14434/ijdl.v16i2.42006
+Suryavanshi 2025,Build a certainty-based marking tool with an LLM,Pre-post with survey,Score 21.5% -> 43.1%; 86% said rating certainty revealed gaps,"Outcomes reflect CBM, not AI",10.1152/advan.00087.2025
+Anand 2026,Summarise 'muddiest point' feedback,Comparison with one human coder,Top theme matched in 20/20 runs; ~20-31 s vs 32 min,Single human reference,10.1152/advan.00252.2024
+Wu 2026,Human-AI precision-teaching lab model,Modified Delphi (15 experts),Consensus on 9/10 indicators; technical feasibility not agreed; teacher retains authority,No student data,10.1152/advan.00026.2026

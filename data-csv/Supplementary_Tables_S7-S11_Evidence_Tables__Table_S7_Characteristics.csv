@@ -1,0 +1,58 @@
+"Supplemental Table S7. Characteristics of included studies (n = 55), grouped by application category",,,,,,,,
+,,,,,,,,
+Study,Country,Design,Sample / material,Physiology topic,Generative AI tool(s),Category,Tier,DOI
+Agarwal 2023,India,Benchmark,55 conceptual MCQs,10 physiology competencies,ChatGPT-3.5; Claude-2,A. Benchmarking,Core,10.7759/cureus.46222
+Banerjee 2023,India,Benchmark,Reasoning questions (60 analysed) by 3 experts,Core concepts across 6 systems,ChatGPT-3.5,A. Benchmarking,Core,10.7759/cureus.43314
+Crowther 2023,USA,Benchmark,100 realistic + 100 hypothetical MCQs,Human physiology (25 objectives),ChatGPT 3.5/4; YouChat; Bard,A. Benchmarking,Core,10.1128/jmbe.00153-23
+Dhanvijay 2023,India,Benchmark,77 case vignettes,12 physiology domains,ChatGPT-3.5; Bard; Bing,A. Benchmarking,Core,10.7759/cureus.42972
+Subramani 2023,India,Benchmark (research letter),One 100-mark university exam,General medical physiology,ChatGPT (unspecified),A. Benchmarking,Core,10.1152/advan.00036.2023
+Bayer 2024,Turkiye,Benchmark vs students,20-item exam; 102 students,Veterinary physiology,ChatGPT-4; 4o; Gemini,A. Benchmarking,Core,10.46328/ijtes.585
+Luke 2024,Singapore,Benchmark,44 physiology MEQs (tutorial/CBL),Preclinical physiology,GPT-3.5; GPT-4 subset,A. Benchmarking,Core,10.1080/0142159X.2024.2308779
+Rocha-Silva 2024,Brazil,Qualitative output analysis,Single prompt series,Lactate and exercise fatigue,ChatGPT-3.5; 4o,A. Benchmarking,Core,10.1152/advan.00073.2024
+Shojaee-Mend 2024,Iran,Benchmark,20 neurophysiology questions (English and Persian),Neurophysiology,ChatGPT-3.5; Claude 2; Bard,A. Benchmarking,Core,10.1038/s41598-024-60405-y
+Soulage 2024,France,Benchmark vs students,41 AI attempts vs 24 students,Uremic syndrome pathophysiology,ChatGPT-3.5,A. Benchmarking,Core,10.1152/advan.00181.2023
+Agarwal 2025,India,Benchmark with item analysis,40 item-analysed MCQs (75 students),Blood physiology,6 free LLMs,A. Benchmarking,Core,10.7759/cureus.81871
+Banerjee 2025,India,Benchmark,30 MCQs,Cardiovascular core concepts,ChatGPT-3.5; GPT-4,A. Benchmarking,Core,10.7759/cureus.83552
+Kchaou 2026,Tunisia,Benchmark,101 official MCQs (French),Respiratory physiology,ChatGPT-5.1; Qwen-3 Max; Perplexity,A. Benchmarking,Core,10.62438/tunismed.v104i05.6620
+Prabhu 2026a,Malaysia,Benchmark vs students,120 MCQs + 48 SAQs; 75 students,All physiology blocks,GPT-4-turbo,A. Benchmarking,Core,10.31436/imjm.v25i01.3212
+Prabhu 2026b,Malaysia,Benchmark,50 vignette MCQs,Endocrine and cardiovascular,ChatGPT; Copilot,A. Benchmarking,Core,10.31436/imjm.v25i01.3213
+Huang 2024,Taiwan,Benchmark (licensure),600 Stage 1 MCQs (79 physiology),Physiology subset,GPT-4 assistant,A. Benchmarking,Peripheral,10.1177/20552076241233144
+Meo 2025,Saudi Arabia,Benchmark,100 MCQs (10 physiology),Physiology subset,DeepSeek-R1; GPT-4; Gemini 1.5 Pro,A. Benchmarking,Peripheral,10.12669/pjms.41.7.12183
+Mine 2025,Japan,Benchmark (dental licensure),353 items (~15 oral physiology),Oral physiology subset,GPT-4o; o1; Claude 3.5; Gemini 2.0,A. Benchmarking,Peripheral,10.1016/j.jds.2025.03.018
+Wu 2025,Taiwan,Benchmark (licensure),"1,188 Stage 1 MCQs (162 physiology)",Physiology subset,GPT-3.5; GPT-4; GPT-4o,A. Benchmarking,Peripheral,10.1371/journal.pone.0324841
+Martin 2026,USA,Benchmark (licensure),85 physiology textbook items + 25 COMLEX items,Physiology subset,ChatGPT-3.5,A. Benchmarking,Peripheral,10.1016/j.ijosm.2026.100816
+Amano 2025,Japan,Task + survey,117 second-year medical students,Heart sounds; blood pressure,ChatGPT-3.5,B. Learner use,Core,10.31662/jmaj.2024-0375
+Egodage 2025,Sri Lanka,Cross-sectional survey,185 second-year MBBS,Physiology (general),ChatGPT among online resources,B. Learner use,Core,10.1152/advan.00061.2025
+Mondal 2025,India,Cross-sectional (classroom),63 first-year MBBS,Anemia,LLM chatbots (unspecified),B. Learner use,Core,10.1152/advan.00236.2024
+Reinke 2025,Australia,Intervention + qualitative,"236 second-year students, 2 cohorts",Neurophysiology,ChatGPT,B. Learner use,Core,10.1152/advan.00245.2024
+Cao 2026,China,Two-group comparison,196 PE students,Exercise physiology,AI agent (Coze),B. Learner use,Core,10.3389/fphys.2026.1853479
+Cimen 2026,Turkiye,"Three-arm randomized allocation, mixed",75 nursing students,Respiratory physiology,Gemini 1.5 Flash,B. Learner use,Core,10.3389/fphys.2026.1816470
+Elsamanoudy 2026,Saudi Arabia,"Non-randomized, cross-module",47 third-year medical students,Reproductive physiology,Custom GPT (GPT-4o),B. Learner use,Core,10.1186/s12909-026-09088-9
+Embang 2026,Singapore,"Mixed methods, users vs non-users",57 first-year medical students,Cardiovascular physiology,ChatGPT Q&A platform,B. Learner use,Core,10.1007/s10459-026-10547-7
+Nagao 2026,Japan,Within-subject comparison,34 second-year medical students,Autonomic pharmacology/physiology,ChatGPT-3.5/4; Bing,B. Learner use,Core,10.1152/advan.00018.2026
+Nunez 2026,Spain,Single-group pre-post,30 speech therapy students,Voice physiology,ChatGPT,B. Learner use,Core,10.1152/advan.00174.2025
+Revathy 2026,India,Crossover pilot,60 Phase 1 MBBS students,Six physiology-linked clinical cases,Custom GPT virtual patient,B. Learner use,Core,10.7860/JCDR/2026/87274.23886
+Ribeiro 2026,Brazil,"Two-group, lottery allocation",64 PE undergraduates,Exercise physiology,Custom GPT,B. Learner use,Core,10.3389/fphys.2026.1894046
+Sundareswaran 2026,India,Two-group comparison (roll-number allocation),90 first-year MBBS students,Six physiology systems (new topics),Students' choice of 5 LLMs vs textbooks,B. Learner use,Core,10.18103/mra.v14i2.7295
+Weiss 2026,Israel,Post-activity survey,38 first-year students,Membrane transport disorders,Generative AI (unspecified),B. Learner use,Core,10.1152/advan.00179.2026
+Robleto 2024,USA,Post-activity survey,73 of 202 first-year medical students,Clinical case in a cell physiology unit,Glass AI (GPT-4-based),B. Learner use,Peripheral,10.1080/0142159X.2024.2305369
+Chen 2025,Australia/China,Survey + historical marks,186 respondents (2 campuses),Pathophysiology subject,Students' choice,B. Learner use,Peripheral,10.1152/advan.00181.2024
+Cheng 2025,USA,"Teaching innovation, pre/post",61 nutrition students,Obesity physiology and etiology,ChatGPT; Copilot; other AI tools,B. Learner use,Peripheral,10.1152/advan.00025.2025
+Leahy 2025,Ireland,"Mixed methods, 3 cohorts",Physiology cohort up to 16 of 25,Physiology literature review,ChatGPT-3.5,B. Learner use,Peripheral,10.3390/educsci15070807
+Kirpalani 2026,Canada,Within-subject experiment,57 first-year medical students,Foundational renal items,ChatGPT-4o,B. Learner use,Peripheral,10.1093/joneph/aajag033
+Agarwal 2023b,India,Item-generation evaluation,110 MCQs per model,11 physiology modules,ChatGPT; Bard; Bing,C. Assessment,Core,10.7759/cureus.40977
+Teckwani 2024,Singapore,Grading reliability,117 assignments,Sports physiology,GPT-3.5; GPT-4o; Gemini,C. Assessment,Core,10.1152/advan.00137.2024
+Camarata 2025,USA,Item-generation evaluation,65 MCQs,Renal physiology,GPT-4,C. Assessment,Core,10.1152/advan.00106.2024
+Chauhan 2025,India,Crossover item analysis + focus group,80 MCQs; 120 first-year MBBS,"Cardiovascular, respiratory, endocrine",ChatGPT-4,C. Assessment,Core,10.1007/s40593-025-00471-z
+Dhanvijay 2025,India,Item analysis in real exam,"100 MCQs, 124 students",5 physiology systems,DeepSeek R1,C. Assessment,Core,10.1152/advan.00197.2025
+Hyatt 2025,USA,Diagnostic accuracy,Known-origin essays; 9 raters,Plasma membrane,4 AI detectors,C. Assessment,Core,10.1152/advan.00235.2024
+Mufti 2025,India,Item analysis comparison,50 MCQs; 42 recent MBBS graduates,Physiology (10 themes),Gemini; Llama; Copilot; ChatGPT,C. Assessment,Core,10.1055/s-0045-1813040
+Montrezor 2026,Brazil,Descriptive report,156 first-year medical students,BP regulation; GI control,ChatGPT (free),C. Assessment,Core,10.1152/advan.00318.2025
+Bolgova 2025,Saudi Arabia,Grading agreement,201 physiology SAQ answers,Lung compliance,5 LLMs,C. Assessment,Peripheral,10.1080/10872981.2025.2550751
+Sawamura 2025,Japan,Item-generation evaluation,20 physiology MCQs,Physiology (PT licensure),Custom GPT,C. Assessment,Peripheral,10.7759/cureus.79183
+Bell 2025,Canada,Practice report,One lab section,Neuromuscular junction,ChatGPT-4,D. Educator support,Core,10.1152/advan.00130.2024
+Crowther 2025,USA,Output evaluation,3 topics x 4 courses,Physiology and exercise physiology,GPT-4o; Claude 3.5; Gemini,D. Educator support,Core,10.1152/advan.00159.2024
+Davis 2025,USA,Design case,Whole course (~520 students per semester),Human physiology,ChatGPT-4,D. Educator support,Core,10.14434/ijdl.v16i2.42006
+Suryavanshi 2025,India,Pre-post (AI-built tool),195 first-year MBBS,Anemia,Claude 3.5 Sonnet,D. Educator support,Core,10.1152/advan.00087.2025
+Anand 2026,USA,Feasibility comparison,63 feedback responses,Respiratory physiology,Claude Sonnet 4.0; GPT-4.1,D. Educator support,Core,10.1152/advan.00252.2024
+Wu 2026,China,Modified Delphi,15 experts,Physiology laboratory,LLM assistant; DeepSeek grader,D. Educator support,Core,10.1152/advan.00026.2026

@@ -1,0 +1,24 @@
+Supplementary Table S13. Appraisal of the 20 benchmarking studies,,,,,,,
+"Contamination risk: Low = items newly written or confirmed unpublished; Possible = public, textbook or commercial items; Unclear = local items without information on availability. Model version and query-date reporting are given in the Quality notes sheet.",,,,,,,
+,,,,,,,
+Study,Physiology items,Item source,Contamination risk,Answer key and scoring,Runs per item,Prompting and settings,Assessor blinding
+Subramani 2023,"One 100-mark university paper (essays, short notes, 20 MCQs)",Local university examination,Unclear,Graded by department faculty,Not reported,Questions typed directly,Not reported
+Banerjee 2023,60 analysed (82 written) reasoning questions,Newly written by physiologists,Low,"Three experts, 0-5 rubric",1 (first response),Not described beyond direct entry,Not reported
+Dhanvijay 2023,77 case vignettes,"Newly written, expert-validated",Low,"Two physiologists, SOLO-based 0-4 rating",Not reported,'Read the case vignette and answer the questions',Not reported
+Agarwal 2023,55 conceptual MCQs,Written by the first author,Low,Author key; explanations rated by 3 authors,1,Role prompt,Not reported
+Crowther 2023,100 realistic + 100 hypothetical MCQs,Both banks assembled for the study from course templates; prior availability of templates unknown,Unclear,Course key; right or wrong by letter chosen,1-5 (3-5 in later rounds),Randomised order within objectives; re-asked only if no single answer,Not applicable (MCQ)
+Luke 2024,44 tutorial and case-based questions (GPT-4: 15-question subset),Internal questions not available online,Low,Two examiners with marking scheme,1,New conversation per question,Examiners not blinded
+Soulage 2024,Data-interpretation examination (translated),Local university examination,Unclear,One senior scholar,41 attempts across sessions,Multiple sessions and accounts,Grader blinded
+Rocha-Silva 2024,"Open questions on lactate, fatigue and pain",Authors' generic questions,Unclear,Qualitative appraisal against literature; no rubric,"Few, with follow-up prompts",Generic vs persona prompts reported,Not applicable
+Shojaee-Mend 2024,20 questions in English and Persian,Newly written,Low,"Three physiologists, 0-5 (ICC 0.978)",1,Expert persona with chain-of-thought,Not reported
+Bayer 2024,20 MCQs,Course examination,Unclear,Course key; descriptive only,1,Examination rules given by prompt; identical prompts across models,Not applicable (MCQ)
+Banerjee 2025,30 MCQs,"Standard textbooks (Berne and Levy, Guyton and Hall, Ganong)",Possible,Faculty key; explanations checked by subject experts,1 (first response),Manual entry; no regeneration,Not reported
+Agarwal 2025,40 item-analysed MCQs,Local examination; at least one item previously used in a postgraduate examination,Possible,Official key,3 users per model,Standardised prompt; default settings,Not applicable (MCQ)
+Kchaou 2026,101 MCQs (505 propositions),Official examinations never published online,Low,Faculty-validated key,1,Standardised prompt; separate sessions,Not applicable (MCQ)
+Prabhu 2026a,120 MCQs and 48 SAQs,Past block examinations,Unclear,Two evaluators with answer key,1 (first response),Short prompts,Not reported
+Prabhu 2026b,50 vignette MCQs,Commercial question banks,Possible,Bank key; explanations rated by two physiologists,2 users,Separate conversations; first response,Not applicable (MCQ)
+Huang 2024,79 physiology items of 600,"Public licensing examinations, February 2022-February 2023",Possible,Official key,1 (zero-shot),Custom assistant; zero-shot,Not applicable (MCQ)
+Wu 2025,"162 physiology items of 1,188","Public licensing examinations, July 2021-February 2024; image items excluded",Possible,Official key,Not reported,Standardised format; randomised order,Not applicable (MCQ)
+Meo 2025,10 physiology items of 100,"Textbooks, journals, web sources and examination pools",Possible,Source key,1 (initial response),Each item entered individually; no regeneration,Not applicable (MCQ)
+Mine 2025,About 15 oral physiology items of 353,Public national licensing examination,Possible,Official key,1,Zero-shot; new conversation,Not applicable (MCQ)
+Martin 2026,85 textbook and 25 COMLEX practice items,"Ganong end-of-chapter items, Case Files and public COMLEX practice items; image items excluded",Possible,Source keys,Not reported,Single instruction prompt,Not applicable (MCQ)

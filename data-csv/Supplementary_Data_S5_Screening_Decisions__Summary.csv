@@ -1,0 +1,27 @@
+Records (all sources),533
+Excluded at title/abstract,461
+  Not primary research,180
+  No educational use,127
+  Not generative AI,84
+  Clinical or specialty context,34
+  Not physiology / not separable / out of scope,36
+Not retrieved,2
+Excluded at full text,15
+Included,55
+,
+Independent screening of a random 20% sample (stratified by first-reviewer decision),
+Records in sample,106
+First vs second: both proceed,12
+First vs second: both exclude,89
+First vs second: observed agreement,0.952830188679245
+First vs second: Cohen's kappa,0.800301431801055
+First vs third: both proceed,14
+First vs third: both exclude,88
+First vs third: observed agreement,0.962264150943396
+First vs third: Cohen's kappa,0.853185595567867
+All three agree,100
+Fleiss' kappa (3 raters),0.850200204129701
+,
+Sampling: the 20% sample (n = 106) was drawn at random (fixed seed) and proportionally from records the first author passed to full text (14 of 69) and excluded (92 of 461); records were presented in random order without the first author's decisions or publication type.,
+"Agreement: Cohen's kappa for each second reviewer against the first author and Fleiss' kappa for all three, on the binary decision 'proceed to full text' (Include or Unclear) vs 'Exclude'.",
+Disagreements (six records) were resolved by discussion; all six decisions matched the first author's original decision or were excluded at full text in any case.,

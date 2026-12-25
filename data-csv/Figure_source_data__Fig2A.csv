@@ -1,0 +1,10 @@
+Study,Model,Plotted value,Unit,Items,Source location
+Luke 2024,GPT-3.5,59.2,Score out of 100,15-question subset (3 per score band) of 44 tutorial questions; physiology,Results; GPT-4 subset comparison (author-reported; difference not significant)
+Luke 2024,GPT-4,68.6,Score out of 100,Same 15 questions,Results (author-reported)
+Banerjee 2025,GPT-3.5,60,% correct,30 textbook MCQs,Results; Table 1 (author-reported)
+Banerjee 2025,GPT-4,83.3,% correct,Same 30 MCQs,Results; Table 1 (author-reported)
+Wu 2025,GPT-3.5,55.56,% correct,162 physiology licensing MCQs,Results; subject table (author-reported)
+Wu 2025,GPT-4,91.98,% correct,Same 162 items,Results; subject table (author-reported)
+Wu 2025,GPT-4o,92.59,% correct,Same 162 items,Results; subject table (author-reported)
+Bayer 2024,GPT-4,60,% correct,20 veterinary physiology MCQs,Results table (author-reported)
+Bayer 2024,GPT-4o,90,% correct,Same 20 MCQs,Results table (author-reported)

@@ -1,0 +1,11 @@
+"Supplementary Table S4. Author self-assessment against SANRA (Baethge et al., 2019; items as in Fig. 1 of the original publication)",,,
+Each item scored 0 (low) to 2 (high). Self-ratings are not independent and should be read as a reporting checklist.,,,
+,,,
+SANRA item,Score,Justification (where in manuscript),Action before submission
+1. Justification of the article's importance for the readership,2,Introduction paragraphs 1-2: rapid uptake of generative AI by physiology students and why physiology's mechanistic reasoning makes it a revealing test case.,
+2. Statement of concrete aims or formulation of questions,2,Introduction final paragraph: aim plus three explicit review questions.,
+3. Description of the literature search,2,"Methods: databases, dates, concept blocks, date limit, supplementary PubMed search, hand-searching, eligibility criteria; full strings in Table S1.",
+4. Referencing,2,Every included study and key external statement is referenced; reference details verified against PubMed or publisher records.,Unify reference style (APS) before submission.
+5. Scientific reasoning (incorporation of appropriate evidence),2,"Evidence weighed by design: RoB 2 or ROBINS-I appraisal of comparative studies, domain-based appraisal of benchmarks, outcome levels kept separate, Core-only sensitivity analysis.",
+6. Appropriate presentation of data,2,"Key outcome data are reported numerically; confidence intervals or IQRs are given wherever the source studies reported them (e.g., Ribeiro Da Silva Junior et al., 2026; Kirpalani & Wang, 2026; Soulage et al., 2024); an internally inconsistent source interval was replaced by the reported SE (Nagao et al., 2026), and the Methods state that most studies did not report them.",
+Sum score,12,Out of 12,

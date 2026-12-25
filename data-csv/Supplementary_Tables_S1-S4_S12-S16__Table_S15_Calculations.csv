@@ -1,0 +1,6 @@
+Supplementary Table S15. Estimates calculated by the reviewers from reported summary data,,,,,
+Formulas and assumptions are given so that each value can be reproduced.,,,,,
+,,,,,
+Study,Outcome,Source values,Formula,Result,Assumptions and caveats
+Cao 2026,Summative course score,"AI-agent group 86.75 (SD 4.93), n = 98; offline group 81.14 (SD 4.54), n = 98 (Results)",Welch: difference = 86.75 - 81.14 = 5.61; SE = sqrt(4.93^2/98 + 4.54^2/98) = 0.677; df = 192.7; t(0.975) = 1.972; 95% CI = 5.61 +/- 1.335,5.6 points (95% CI 4.3 to 6.9); bounds before rounding 4.27 and 6.95,Independent groups; reported group sizes treated as analysed; unadjusted; class clustering not accounted for; rounded to one decimal place
+Sundareswaran 2026,15-item MCQ score,LLM group 6.3 (SD 2.9); textbook group 6.7 (SD 2.6) (Results table); 45 allocated per group; analysed n not reported,Welch: difference = 6.3 - 6.7 = -0.4; SE = sqrt(2.9^2/45 + 2.6^2/45) = 0.5806; df = 87.0; t(0.975) = 1.988; 95% CI = -0.4 +/- 1.154,-0.4 points (95% CI -1.6 to 0.8); bounds before rounding -1.554 and 0.754,"Conditional on 45 analysed per group (assumed, not confirmed); inputs are rounded to one decimal place. The implied two-sided P (about 0.49) differs from the reported P = 0.81; with rounded inputs and unknown analysed numbers this does not establish an error"
